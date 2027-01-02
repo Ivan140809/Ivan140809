@@ -140,10 +140,10 @@ current    : "Automatización de detección de incidentes con AI y análisis de 
 ## `$ tail -f ./activity.log` — Actividad reciente
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#22](https://github.com/x19marlon/EDU-TRACE/pull/22) in [x19marlon/EDU-TRACE](https://github.com/x19marlon/EDU-TRACE)
-2. 💪 Opened PR [#22](https://github.com/x19marlon/EDU-TRACE/pull/22) in [x19marlon/EDU-TRACE](https://github.com/x19marlon/EDU-TRACE)
-3. 🔒 Closed issue [#2](https://github.com/x19marlon/EDU-TRACE/issues/2) in [x19marlon/EDU-TRACE](https://github.com/x19marlon/EDU-TRACE)
-4. 🎉 Merged PR [#65](https://github.com/CapituloJaverianoACM/UniApp-ACM/pull/65) in [CapituloJaverianoACM/UniApp-ACM](https://github.com/CapituloJaverianoACM/UniApp-ACM)
+1. 🎉 Merged PR [#1](https://github.com/Ivan140809/full-notebook/pull/1) in [Ivan140809/full-notebook](https://github.com/Ivan140809/full-notebook)
+2. 💪 Opened PR [#1](https://github.com/Ivan140809/full-notebook/pull/1) in [Ivan140809/full-notebook](https://github.com/Ivan140809/full-notebook)
+3. 🎉 Merged PR [#22](https://github.com/x19marlon/EDU-TRACE/pull/22) in [x19marlon/EDU-TRACE](https://github.com/x19marlon/EDU-TRACE)
+4. 💪 Opened PR [#22](https://github.com/x19marlon/EDU-TRACE/pull/22) in [x19marlon/EDU-TRACE](https://github.com/x19marlon/EDU-TRACE)
 5. 💪 Opened PR [#65](https://github.com/CapituloJaverianoACM/UniApp-ACM/pull/65) in [CapituloJaverianoACM/UniApp-ACM](https://github.com/CapituloJaverianoACM/UniApp-ACM)
 <!--END_SECTION:activity-->
 
